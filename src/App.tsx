@@ -220,12 +220,18 @@ export default function Home() {
       </motion.div>
     </div>}
     <main className="bg-[#060308] text-white" style={{ fontFamily: '"Space Mono", monospace', visibility: entered ? "visible" : "hidden" }} aria-hidden={!entered}>
-      {/* 화면 정중앙에 뜬금없이 고정되는 이미지 */}
-      <img
-        src="/loopy.png"
-        alt="Center image"
-        className="pointer-events-none fixed left-1/2 top-1/2 z-40 w-48 -translate-x-1/2 -translate-y-1/2 rounded-2xl shadow-2xl sm:w-64"
-      />
+      <div className="pointer-events-none fixed left-1/2 top-1/2 z-40 flex -translate-x-1/2 -translate-y-1/2 items-center gap-3 sm:gap-4">
+        <img
+          src="/loopy.png"
+          alt="Loopy"
+          className="h-36 w-36 rounded-2xl object-cover shadow-2xl sm:h-52 sm:w-52"
+        />
+        <img
+          src="/cat.jpg"
+          alt="Thumbs up cat"
+          className="h-36 w-36 rounded-2xl object-cover shadow-2xl sm:h-52 sm:w-52"
+        />
+      </div>
       <Hero entranceComplete={entered} onReady={onReady} /><AboutSystemSection /><FocusSection /><MetricsStrip /><LayersSection /><ProjectsSection /><DisciplineSection /><ProcessSection /><ContactSection />
     </main></>;
 }

@@ -144,7 +144,7 @@ function FocusSection() {
 }
 
 const skillGroups = [
-  ["Frontend", ["React", "JavaScript"]],
+  ["Frontend", ["React", "JavaScript", "what"]],
   ["Backend", ["FastAPI", "Python", "Java", "C"]],
   ["Cloud & Infra", ["Kubernetes", "Docker", "Linux", "Kafka", "CI/CD"]],
   ["Security", ["MITRE ATT&CK", "XSS", "Cryptography", "Runtime Security", "SBOM"]],

@@ -1,0 +1,9 @@
+name: portfolio-local
+
+services:
+  web:
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:4001:80"
+    restart: unless-stopped

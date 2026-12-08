@@ -216,7 +216,7 @@ export default function Home() {
         animate={dismissing ? { opacity: 0, filter: reducedMotion ? "blur(0px)" : "blur(22px)" } : { opacity: 1, filter: "blur(0px)" }}
         transition={{ duration: reducedMotion ? 0 : 0.9, ease: "easeInOut" }}
         onAnimationComplete={() => { if (dismissing) setEntered(true); }}>
-        <span className="intro-word" data-text="breakpack" aria-hidden="true">breakpack</span>
+        <span className="intro-word" data-text="it's mine now" aria-hidden="true">it's mine now</span>
       </motion.div>
     </div>}
     <main className="bg-[#060308] text-white" style={{ fontFamily: '"Space Mono", monospace', visibility: entered ? "visible" : "hidden" }} aria-hidden={!entered}><Hero entranceComplete={entered} onReady={onReady} /><AboutSystemSection /><FocusSection /><MetricsStrip /><LayersSection /><ProjectsSection /><DisciplineSection /><ProcessSection /><ContactSection /></main></>;

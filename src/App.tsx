@@ -219,5 +219,13 @@ export default function Home() {
         <span className="intro-word" data-text="it's mine now" aria-hidden="true">it's mine now</span>
       </motion.div>
     </div>}
-    <main className="bg-[#060308] text-white" style={{ fontFamily: '"Space Mono", monospace', visibility: entered ? "visible" : "hidden" }} aria-hidden={!entered}><Hero entranceComplete={entered} onReady={onReady} /><AboutSystemSection /><FocusSection /><MetricsStrip /><LayersSection /><ProjectsSection /><DisciplineSection /><ProcessSection /><ContactSection /></main></>;
+    <main className="bg-[#060308] text-white" style={{ fontFamily: '"Space Mono", monospace', visibility: entered ? "visible" : "hidden" }} aria-hidden={!entered}>
+      {/* 화면 정중앙에 뜬금없이 고정되는 이미지 */}
+      <img
+        src="/loopy.png"
+        alt="Center image"
+        className="pointer-events-none fixed left-1/2 top-1/2 z-40 w-48 -translate-x-1/2 -translate-y-1/2 rounded-2xl shadow-2xl sm:w-64"
+      />
+      <Hero entranceComplete={entered} onReady={onReady} /><AboutSystemSection /><FocusSection /><MetricsStrip /><LayersSection /><ProjectsSection /><DisciplineSection /><ProcessSection /><ContactSection />
+    </main></>;
 }

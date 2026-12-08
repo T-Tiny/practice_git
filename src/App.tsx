@@ -57,7 +57,7 @@ function HoverLabel({ children }: { children: string }) {
 
 function DownloadButton() {
   const [hovered, setHovered] = useState(false);
-  return <motion.a href="https://golden-desert-2ad.notion.site/244ef8bc0fc080858704e48047818273?pvs=74" target="_blank" rel="noreferrer" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} className="ml-2 flex h-9 shrink-0 items-center rounded-full bg-white px-3.5 text-[12px] text-black sm:h-12 sm:px-6 sm:text-[14px]" whileHover={{ scale: 1.03, backgroundColor: "#e2e2e6" }} whileTap={{ scale: 0.97 }}><ScrambleText text="View Profile" isHovered={hovered} /></motion.a>;
+  return <motion.a href="https://golden-desert-2ad.notion.site/244ef8bc0fc080858704e48047818273?pvs=74" target="_blank" rel="noreferrer" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} className="ml-2 flex h-9 shrink-0 items-center rounded-full bg-white px-3.5 text-[12px] text-black sm:h-12 sm:px-6 sm:text-[14px]" whileHover={{ scale: 1.03, backgroundColor: "#e2e2e6" }} whileTap={{ scale: 0.97 }}><ScrambleText text="View My New Profile" isHovered={hovered} /></motion.a>;
 }
 
 function Navbar({ visible }: { visible: boolean }) {
@@ -158,7 +158,7 @@ function FocusSection() {
 }
 
 const skillGroups = [
-  ["Frontend", ["React", "JavaScript"]],
+  ["Frontend", ["React", "JavaScript", "what"]],
   ["Backend", ["FastAPI", "Python", "Java", "C"]],
   ["Cloud & Infra", ["Kubernetes", "Docker", "Linux", "Kafka", "CI/CD"]],
   ["Security", ["MITRE ATT&CK", "XSS", "Cryptography", "Runtime Security", "SBOM"]],
@@ -229,7 +229,7 @@ export default function Home() {
         animate={dismissing ? { opacity: 0, filter: reducedMotion ? "blur(0px)" : "blur(22px)" } : { opacity: 1, filter: "blur(0px)" }}
         transition={{ duration: reducedMotion ? 0 : 0.9, ease: "easeInOut" }}
         onAnimationComplete={() => { if (dismissing) setEntered(true); }}>
-        <span className="intro-word" data-text="breakpack" aria-hidden="true">breakpack</span>
+        <span className="intro-word" data-text="it's mine now" aria-hidden="true">it's mine now</span>
       </motion.div>
     </div>}
     <main className="bg-[#060308] text-white" style={{ fontFamily: '"Space Mono", monospace', visibility: entered ? "visible" : "hidden" }} aria-hidden={!entered}><Hero entranceComplete={entered} onReady={onReady} /><AboutSystemSection /><FocusSection /><MetricsStrip /><LayersSection /><ProjectsSection /><DisciplineSection /><ProcessSection /><ContactSection /></main></>;
